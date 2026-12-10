@@ -12,7 +12,7 @@ task_1_preprocessing/
 ├── titanic.csv                    # Raw input dataset (891 rows)
 ├── titanic_train_cleaned.csv      # Cleaned, outlier-filtered & scaled training set (621 rows, 13 cols)
 ├── titanic_test_cleaned.csv       # Cleaned & scaled test set (179 rows, 13 cols)
-├── fare_outliers_comparison.png   # Before/after boxplot of training fare outliers
+├── fare_outliers_comparison_new.png   # Before/after boxplot of training fare outliers
 └── README.md                      # Documentation
 ```
 
